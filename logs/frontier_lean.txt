@@ -1,0 +1,4 @@
+'Frontier.atom_slack' depends on axioms: [propext, Quot.sound]
+'Frontier.block' depends on axioms: [propext, Quot.sound]
+'Frontier.cell' depends on axioms: [propext, Quot.sound]
+'Frontier.no_extra' depends on axioms: [propext, Quot.sound]

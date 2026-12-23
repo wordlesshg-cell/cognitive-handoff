@@ -1,0 +1,36 @@
+case E Rfull O H link Use Rstate
+base (1, 1, 1, 1, 1, 1, 1)
+pause (0, 1, 1, 1, 1, 1, 1)
+rule (1, 0, 1, 1, 1, 1, 0)
+reset (1, 1, 1, 0, 1, 0, 1)
+copy (1, 1, 0, 1, 1, 1, 1)
+cut (1, 0, 1, 1, 0, 0, 1)
+sealed (1, 1, 1, 1, 0, 0, 1)
+cancel (1, 1, 1, 1, 1, 0, 1)
+Distinct 5-tuples, distinct 6-tuples 32 32
+single 5 P(A), P(B), half mean gap, Lpol*, Hjoint, Lmerge [0.58194365 0.41805635 0.08194365 0.08346876 4.55214829 0.        ]
+single 8 P(A), P(B), half mean gap, Lpol*, Hjoint, Lmerge [0.68463501 0.31536499 0.18463501 0.18611459 4.57141561 0.        ]
+single 12 P(A), P(B), half mean gap, Lpol*, Hjoint, Lmerge [0.69182322 0.30817678 0.19182322 0.19511967 3.71501495 0.        ]
+single 20 P(A), P(B), half mean gap, Lpol*, Hjoint, Lmerge [0.67571881 0.32428119 0.17571881 0.18431167 3.26874822 0.        ]
+single 36 P(A), P(B), half mean gap, Lpol*, Hjoint, Lmerge [0.64522886 0.35477115 0.14522885 0.16676161 3.4386852  0.        ]
+repeat 5 P(A), P(B), half mean gap, Lpol*, Hjoint, Lmerge [0.58194365 0.41805635 0.08194365 0.08346876 4.55214829 0.        ]
+repeat 8 P(A), P(B), half mean gap, Lpol*, Hjoint, Lmerge [0.75356608 0.24643392 0.25356608 0.25372307 3.62908191 0.        ]
+repeat 12 P(A), P(B), half mean gap, Lpol*, Hjoint, Lmerge [0.80622642 0.19377358 0.30622642 0.30623358 2.25985393 0.        ]
+repeat 20 P(A), P(B), half mean gap, Lpol*, Hjoint, Lmerge [0.81102949 0.18897051 0.31102949 0.31102964 2.04769784 0.        ]
+repeat 36 P(A), P(B), half mean gap, Lpol*, Hjoint, Lmerge [0.81104872 0.18895128 0.31104872 0.31104885 2.046728   0.        ]
+reference individual returns 0.8345344602686328 0.8345344602686326
+A first Lpol, success, Lcoh [ 0.61246715  0.83453446 -0.        ]
+B first Lpol, success, Lcoh [0.61246715 0.83453446 0.        ]
+tick first Lpol, success, Lcoh [0.30623358 0.36828728 0.46624718]
+role first Lpol, success, Lcoh [0.30623358 0.83453446 0.        ]
+persist first Lpol, success, Lcoh [ 0.30623358  1.         -0.16546554]
+fair regrets 10.0 1.0
+minimax regrets 1.8181818181818188 1.8181818181818181
+A regrets 0.0 2.0
+B regrets 20.0 0.0
+pure ideals: tick success 0.359375
+consistency 1.0182202130902542e-16 0.8281521553766547
+traj_count, Ltraj* 202 0.46651541303104255
+trajectory tick Ltraj, left, right, success 0.6505651132919743 0.18414364184919402 0.18414364184919402 0.36828728369838803
+trajectory role Ltraj, left, right, success 0.46651541303104255 0.41726723013431605 0.41726723013431627 0.8345344602686323
+trajectory persist Ltraj, left, right, success 0.5662964511858709 0.4999999999999998 0.49999999999999983 0.9999999999999996

@@ -1,0 +1,2 @@
+Symmetric finite LPs 192 max discrepancy 4.440892098500626e-16
+Without symmetry, both endpoints at minimum radius equal 0.5 in S3 example.

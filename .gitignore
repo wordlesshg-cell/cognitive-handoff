@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.venv/
+.lake/
+full_context/prefix1_witness.csv
+.DS_Store

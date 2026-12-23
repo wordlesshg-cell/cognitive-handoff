@@ -1,0 +1,18 @@
+'Continuity.read_route' depends on axioms: [propext, Quot.sound]
+'Continuity.sole_owner' depends on axioms: [propext]
+'Continuity.retired' depends on axioms: [propext, Quot.sound]
+'Continuity.online' depends on axioms: [propext, Quot.sound]
+'Continuity.no_stale' depends on axioms: [propext, Quot.sound]
+'Continuity.transfer' depends on axioms: [propext, Quot.sound]
+'Continuity.copy_projection' depends on axioms: [propext, Quot.sound]
+'Continuity.cancel' does not depend on any axioms
+'Continuity.storage_with_silent_read' does not depend on any axioms
+'Continuity.subI' depends on axioms: [propext, Quot.sound]
+'Continuity.kernel_zero' depends on axioms: [propext, Quot.sound]
+'Continuity.triangle' depends on axioms: [propext, Quot.sound]
+'Continuity.midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuity.minimax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuity.walk8' does not depend on any axioms
+'Continuity.handoff_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Continuity.extension_missing' does not depend on any axioms
+'Continuity.extension_injective' does not depend on any axioms
