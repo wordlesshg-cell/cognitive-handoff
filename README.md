@@ -10,7 +10,7 @@ Finite-state experiments and Lean 4 proofs on personal identity, gradual replace
 
 [English paper (PDF)](Cognitive-Handoff.pdf) · [English paper (Markdown)](Cognitive-Handoff.md) · [中文原稿](zh/从认知扩展到载体交接.pdf) · [可复制正文](zh/从认知扩展到载体交接.md) · [原创性与发表评估](zh/原创性与发表评估.md)
 
-**从认知扩展到载体交接**　如果一台电脑已经和我共同思考了许多年，当旧载体逐渐退出时，它还需要保留什么，才能继续这个过程？本仓库收录中英文手稿、Lean 4 证明与可复现实验。研究限于有限状态模型。
+**从认知扩展到载体交接**　如果一台电脑已经和我的大脑连接在一次共同思考了许多年，当旧载体逐渐退出时，它还需要保留什么，才能继续这个过程？本仓库收录中英文手稿、Lean 4 证明与可复现实验。研究限于有限状态模型。
 
 If a computer has been thinking with a person for years, what must it retain to continue the joint process when the old site retires?
 
