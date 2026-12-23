@@ -1,0 +1,51 @@
+Cognitive Handoff — Source-Available License, version 1.0
+Anthropic exclusion
+
+1. Scope
+
+This license covers the original code, proofs, manuscripts, documentation,
+and data in this repository, to the extent the respective rights holders
+can license them. It does not license third-party material or dependencies,
+which remain subject to their own terms.
+
+2. Excluded use
+
+An "Excluded Entity" is Anthropic, PBC (also called Anthropic PBC), any
+entity that directly or indirectly controls, is controlled by, or is under
+common control with it, and any successor to its business. Control means
+the power to direct an entity's management or policies.
+
+No rights under this license are granted to an Excluded Entity, or to
+anyone acting on its behalf to the extent of that activity. This exclusion
+applies to all uses requiring permission, including internal research,
+software development, model training, fine-tuning, evaluation, and the
+development or operation of products or services. A person is not excluded
+merely because they are a customer of an Excluded Entity.
+
+3. Permissions and conditions
+
+Subject to these terms, the rights holders grant each other recipient a
+worldwide, royalty-free, non-exclusive copyright license to use, run, copy,
+modify, display, perform and distribute the covered material, including for
+commercial purposes.
+
+When sharing the material or substantial portions, including as part of a
+modified work, you must preserve attribution, include this license, identify
+your changes, and keep the exclusion in section 2 applicable to the covered
+material. You may not grant rights to the covered material on behalf of the
+rights holders beyond this license. You may not knowingly provide covered
+material to an Excluded Entity for its use or arrange for
+another party to exercise these permissions on an Excluded Entity's behalf.
+
+4. Independent rights
+
+This license grants no patent or trademark rights. It does not restrict
+uses allowed independently by law or by separate valid permissions,
+including applicable GitHub platform rights. It does not claim exclusive
+rights over facts, mathematical ideas, or independently developed work.
+
+5. Disclaimer
+
+The material is provided as is, without warranty of any kind. To the extent
+permitted by applicable law, the rights holders are not liable for damages
+arising from its use.
